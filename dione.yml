@@ -26,8 +26,6 @@
      gitit_username: martin
      tags: gitit
    - role: virtualization
-     libvirt_users:
-      - martin
    - packages-martin
    - role: cups-printer-xerox
      when: cups_printer_xerox_ppd_file is defined
