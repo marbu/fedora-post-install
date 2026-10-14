@@ -26,6 +26,7 @@
      - python3-q
      - xmlstarlet
      - jq
+     - yq
      - datamash
      - git
      - git-annex
@@ -69,6 +70,7 @@
      - iotop
      - iotop-c
      - pdf-stapler
+     - qpdf
      - mplayer
      - mpv
      - ffmpeg
@@ -89,5 +91,6 @@
      - GeoIP
      - siege
      - w3m
+     - memtest86+
     state: present
   tags: install-packages
