@@ -10,7 +10,9 @@
   roles:
    - fedora-ansible-dependencies
    - etckeeper
-   - fedora-common
+   - role: fedora-common
+     disable_cisco_openh264: true
+     tags: fedora-common
    - firewall
    - user-root
    - role: users
