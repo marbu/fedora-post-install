@@ -29,5 +29,3 @@
      tags: gitit
    - role: virtualization
    - packages-martin
-   - role: cups-printer-xerox
-     when: cups_printer_xerox_ppd_file is defined
