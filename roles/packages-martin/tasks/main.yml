@@ -21,9 +21,10 @@
      - wipe
      - python3-ipython
      - python3-notebook
+     - black
      - pylint
      - python3-pylint
-     - python3-q
+     - python3-flake8
      - xmlstarlet
      - jq
      - yq
@@ -42,12 +43,9 @@
      - firefox
      - thunderbird
      - keepassxc
-     - ruby
-     - ruby-irb
      - mutt
      - notmuch-mutt
      - abook
-     - goobook
      - msmtp
      - offlineimap
      - graphviz
@@ -92,5 +90,6 @@
      - siege
      - w3m
      - memtest86+
+     - psi-notify
     state: present
   tags: install-packages

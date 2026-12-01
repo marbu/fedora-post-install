@@ -28,4 +28,5 @@
      gitit_username: martin
      tags: gitit
    - role: virtualization
-   - packages-martin
+   - role: packages-martin
+     tags: packages
