@@ -59,7 +59,7 @@
      failed_when: rpm_q_openh264.rc > 1
 
    - name: Swap openh264 with noopenh264 shim
-     ansible.builtin.command: dnf swap *openh264* noopenh264
+     ansible.builtin.command: dnf swap *openh264* noopenh264 -y
      when: rpm_q_openh264.rc == 0
 
    - name: Install noopenh264
