@@ -13,6 +13,9 @@
    - role: fedora-common
      disable_cisco_openh264: true
      tags: fedora-common
+   - role: cryptsetup
+     cryptsetup_tries: 6
+     tags: cryptsetup
    - firewall
    - user-root
    - role: users

@@ -1,0 +1,17 @@
+---
+
+# Inspired by an example from ansible docs
+# https://docs.ansible.com/projects/ansible/latest/collections/community/general/crypttab_module.html
+
+- name: Add tries=N option to every luks device in /etc/crypttab
+  community.general.crypttab:
+    name: '{{ item.device }}'
+    state: opts_present
+    opts: tries={{ cryptsetup_tries }}
+  loop: '{{ ansible_facts["mounts"] }}'
+  when: "'/dev/mapper/luks-' in item.device"
+  register: crypttab_result
+
+- name: Rebuild initramfs
+  ansible.builtin.command: dracut -f
+  when: crypttab_result is changed
