@@ -6,3 +6,5 @@ etckeeper_ignored:
  - 'printcap'
  - 'ntp.conf'
  - 'cups/ppd'
+ - 'systemd/system.control'
+ - 'tuned/active_profile'
